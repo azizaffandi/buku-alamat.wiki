@@ -77,4 +77,30 @@ Langkah yang pertama yaitu menambahkan modul MatDialog, MatFormField, dan MatInp
 
 Selanjutnya yaitu membuat component baru untuk membuat desain dialog. Melalui terminal dengan memasukan perintah ng generate component tambah-alamat
 
+![7](https://user-images.githubusercontent.com/62317116/79523610-cd825600-8088-11ea-8c74-d283bc15eadc.JPG)
+
+Selanjutnya yaitu membuat desain HTML untuk menambahkan alamat baru Pada file tambah-alamat/tambah-alamat.component.html 
+
+![17](https://user-images.githubusercontent.com/62317116/79523849-42559000-8089-11ea-8e26-a2b976f580b8.JPG)
+
+Selanjutnya yaitu menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+
+![18](https://user-images.githubusercontent.com/62317116/79523931-79c43c80-8089-11ea-9b4d-df1ead6a1160.JPG)
+
+Selanjutnya menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat
+
+![19](https://user-images.githubusercontent.com/62317116/79524111-dde70080-8089-11ea-9882-350578fbb8f1.JPG)
+
+8. Selanjutnya yaitu membuat dialog detail alamat yang digunakan untuk menampilkan data alamat secara detail.
+
+![444444](https://user-images.githubusercontent.com/62317116/79524550-0ae7e300-808b-11ea-886c-0dfc17e65ab4.JPG)
+
+Langkah yang pertama yaitu Buatlah komponen baru dengan menuliskan perintah ng generate component detail-alamat pada terminal serta menambahkan kode HTML pada detail-alamat.component.html
+
+
+
+
+
+
+
 
