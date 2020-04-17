@@ -1,0 +1,2 @@
+Pada kali ini yaitu saya membuat aplikasi buku alamat yang memenuhi fungsional dasar CRUD (Create, Read, Update, Delete) data. Langkah-langkah nya yaitu sebagai berikut
+1. Pertama-tama Persyaratan utama sebelum melakukan instalasi Angular adalah sudah menginstal NodeJS. Jika sudah hal yang harus dilakukan pertama kali yaitu membuat project baru yaitu buku-alamat dengan memasukan perintah ng new buku-alamat.
