@@ -97,6 +97,96 @@ Selanjutnya menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar.
 
 Langkah yang pertama yaitu Buatlah komponen baru dengan menuliskan perintah ng generate component detail-alamat pada terminal serta menambahkan kode HTML pada detail-alamat.component.html
 
+![55555555](https://user-images.githubusercontent.com/62317116/79673536-bbc5bd80-8204-11ea-967c-f612cadaed6d.JPG)
+
+Kemudian menambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts.
+
+![6666](https://user-images.githubusercontent.com/62317116/79673642-a43b0480-8205-11ea-8a7c-5a7fbc0eecd5.JPG)
+
+Kemudian memanggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+
+![777](https://user-images.githubusercontent.com/62317116/79673688-1e6b8900-8206-11ea-9453-1baabb4d0fb5.JPG)
+
+9. Selanjutnya yaitu membuat dialog konfirmasi hapus data.
+
+![888](https://user-images.githubusercontent.com/62317116/79673831-68a13a00-8207-11ea-8575-418e6f842f3d.JPG)
+
+Langkah pertama yaitu  membuat komponen dialog-konfirmasi menggunakan perintah  ng g c dialog-konfirmasi, setelah itu menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog
+
+![aa](https://user-images.githubusercontent.com/62317116/79673887-0bf24f00-8208-11ea-9966-1209c5335d3c.JPG)
+
+![bb](https://user-images.githubusercontent.com/62317116/79673893-1b719800-8208-11ea-8f58-5722bd7b7a4f.JPG)
+
+Kemudian menambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+
+![ccc](https://user-images.githubusercontent.com/62317116/79673983-fd586780-8208-11ea-873a-a8345f203243.JPG)
+
+Kemudian menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!.
+
+![ddd](https://user-images.githubusercontent.com/62317116/79674017-5de7a480-8209-11ea-8511-f437b82f12ef.JPG)
+
+10. Kemudian mengunduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, kemudian mengekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Setelah itu mengbbah nama folder menjadi rest-api.
+
+![eee](https://user-images.githubusercontent.com/62317116/79674096-3a712980-820a-11ea-9288-19a63e9163c1.JPG)
+
+Kemudian memasang modul HTTP pada app.module.ts
+
+![fff](https://user-images.githubusercontent.com/62317116/79674174-b8353500-820a-11ea-8a7b-9239139c5c94.JPG)
+
+Berikutnya adalah membuat api.service.ts dengan menjalankan perintah ng g service api, setelah itu  membuat fungsi pada api.service.ts
+
+![ggg](https://user-images.githubusercontent.com/62317116/79674221-24b03400-820b-11ea-9b1b-7cb21fe574de.JPG)
+
+Setelah itu, memanggil data pada server melalui komponen app.component.ts
+
+![123](https://user-images.githubusercontent.com/62317116/79674270-91c3c980-820b-11ea-8c7b-b952efa6d070.JPG)
+
+![1234](https://user-images.githubusercontent.com/62317116/79674274-9d16f500-820b-11ea-951a-4aa3bb7dedad.JPG)
+
+11. Selanjutnya yaitu Menampilkan Data Server.Langkah pertama yaitu Membuat Mysql database.
+
+![hhh](https://user-images.githubusercontent.com/62317116/79674384-def46b00-820c-11ea-81b1-2412e32f1006.JPG)
+
+Kemudian menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter.
+
+![iii](https://user-images.githubusercontent.com/62317116/79674431-68a43880-820d-11ea-9aba-4e6f11df8b5f.JPG)
+
+12. Selanjutnya yaitu Menampilkan Data pada Aplikasi Angular, langkah pertama yaitu mengupdate file api.service.ts
+
+![jjj](https://user-images.githubusercontent.com/62317116/79674513-19aad300-820e-11ea-9f7f-9bbcd0e4ea8c.JPG)
+
+kemudian mengupdate file app.component.ts.
+
+![kkk](https://user-images.githubusercontent.com/62317116/79674559-73130200-820e-11ea-9f14-f202c914b025.JPG)
+
+kemudian mengupdate file app.component.html
+
+![lll](https://user-images.githubusercontent.com/62317116/79674612-02201a00-820f-11ea-88eb-093727e5fec2.JPG)
+
+![mmm](https://user-images.githubusercontent.com/62317116/79674631-2ed43180-820f-11ea-9862-f079c3d81458.JPG)
+
+13. Selanjutnya yaitu Menambahkan Data Baru. Langkah pertama yaitu menyesuaikan kode pada file file api.service.ts.
+
+![ooo](https://user-images.githubusercontent.com/62317116/79676308-e6694380-820f-11ea-84cd-6c830edd1248.JPG)
+
+kemudian menyesuaikan kode pada file tambah-alamat.component.ts.
+
+![ppp](https://user-images.githubusercontent.com/62317116/79676439-698a9980-8210-11ea-9688-10559a543381.JPG)
+
+kemudian menyesuaikan file tambah-alamat.component.html
+
+![qqq](https://user-images.githubusercontent.com/62317116/79676464-c1290500-8210-11ea-9c2a-55d550f9f63a.JPG)
+
+kemudian menambahkan modul Form pada app.module.ts
+
+
+
+
+
+
+
+
+
 
 
 
