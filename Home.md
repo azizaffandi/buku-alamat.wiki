@@ -179,6 +179,59 @@ kemudian menyesuaikan file tambah-alamat.component.html
 
 kemudian menambahkan modul Form pada app.module.ts
 
+![rrr](https://user-images.githubusercontent.com/62317116/79676511-37c60280-8211-11ea-977e-8ea7075f9f6d.JPG)
+
+kemudian menyesuaikan kode pada file app.component.ts
+
+![vvv](https://user-images.githubusercontent.com/62317116/79676551-896e8d00-8211-11ea-88c7-f9e198bba934.JPG)
+
+14. Selanjutnya yaitu menampilkan data, langkah pertama yaitu menyesuaikan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
+
+![www](https://user-images.githubusercontent.com/62317116/79676596-d7839080-8211-11ea-8388-bf83457e571e.JPG)
+
+selanjutnya menyesuaikan kode pada file app.component.ts 
+
+![aa](https://user-images.githubusercontent.com/62317116/79676618-0f8ad380-8212-11ea-9d78-280177384021.JPG)
+
+selanjutnya menyesuaikan kode pada file detail-alamat.component.ts
+
+![bb](https://user-images.githubusercontent.com/62317116/79676648-62fd2180-8212-11ea-8edc-251d97ff03c1.JPG)
+
+selanjutnya menyesuaikan kode pada file detail-alamat.component.html
+
+![ccc](https://user-images.githubusercontent.com/62317116/79676679-b8393300-8212-11ea-9a14-5997e6ad56eb.JPG)
+
+15. Selanjutnya yaitu memperbarui data, langkah pertama yaitu memastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item) pada file app.component.html
+
+![ddd](https://user-images.githubusercontent.com/62317116/79676720-16661600-8213-11ea-9d06-11cf05f24f11.JPG)
+
+selanjutnya menyesuaikan kode pada app.component.ts
+
+![eee](https://user-images.githubusercontent.com/62317116/79676730-3dbce300-8213-11ea-8f4a-9798f5894354.JPG)
+
+selanjutnya menyesuaikan pada file tambah-alamat.component.ts
+
+![fff](https://user-images.githubusercontent.com/62317116/79676761-870d3280-8213-11ea-9fcc-92288499eecb.JPG)
+
+selanjutnya menyesuaikan kode pada file app.component.ts
+
+![ggg](https://user-images.githubusercontent.com/62317116/79676781-b754d100-8213-11ea-8116-da94ac9ec45d.JPG)
+
+16. Selanjutnya yaitu menghapus data, langkah pertama yaitu melakukan modifikasi pada app.component.ts.
+
+![hhh](https://user-images.githubusercontent.com/62317116/79676800-e2d7bb80-8213-11ea-9425-43eb33341f38.JPG)
+
+selanjutnya memastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+
+![iii](https://user-images.githubusercontent.com/62317116/79676815-16b2e100-8214-11ea-996e-946ee16b6b2e.JPG)
+
+17. Tahap terakhir yaitu mendistribusikan aplikasi Angular agar dapat dijalankan pada browser dengan menjalankan perintah ng build --base-href ./
+
+![last](https://user-images.githubusercontent.com/62317116/79676832-5aa5e600-8214-11ea-8765-9e77926f34db.JPG).
+
+18. Dan ini hasil akhirnya
+
+![kkk](https://user-images.githubusercontent.com/62317116/79676853-9345bf80-8214-11ea-9345-789c84cdd95e.JPG)
 
 
 
